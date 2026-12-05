@@ -42,7 +42,7 @@
   }
  ],
  "sources": [
-  "Engineering/RTO-144/M490L/M490L.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490L-Stereo-Input-Module/PINOUTS/M490L.rto144.json",
   "Modules/INPUT-PRE-AMPS/M490L/MANUALS/1983 - M490L - P007 - 2-3.jpg",
   "Modules/INPUT-PRE-AMPS/M490L/SCHEMATICS/1983 - M490L - 490-02-010 - EXT RIOO RIOZ.jpg",
   "Modules/INPUT-PRE-AMPS/M490L/SCHEMATICS/1983 - M490L - 490-02-010 - MIXIEA BUSES RIGHT CMANNIL.jpg"
@@ -170,6 +170,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M490L/M490L.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490L-Stereo-Input-Module/PINOUTS/M490L.rto144.json"
  }
 }
